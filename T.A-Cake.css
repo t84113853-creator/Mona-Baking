@@ -89,7 +89,7 @@ body{
 .div7{
   display: grid;
   grid-template-columns: 1fr 1fr 1fr;
-  margin-top: 100px;
+  margin-top: 200px;
 }
 
 
@@ -147,11 +147,11 @@ body{
 }
 .divi1{
   position: fixed;
-  top: 0;
-  margin-left: 400px;
+  top: 20px;
+  margin-left: 250px;
 }
 .divi1 {
-  font-size: 5rem;
+  font-size: 7rem;
   font-weight: bold;
   background: linear-gradient(90deg, #977c0f, #ffe100, #977c0f);
   background-size: 200% auto;
